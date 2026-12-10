@@ -27,3 +27,9 @@ The HTML page was checked using the W3C HTML Validator.
 ## Internship
 Cynaris Solutions - Full Stack Development Internship
 Week 1 - Day 1
+# Cynaris Internship
+
+Full Stack Development Internship
+
+## Project
+HTML5 Structure and Semantics
